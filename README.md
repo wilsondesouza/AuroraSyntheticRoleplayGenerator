@@ -4,6 +4,9 @@ Este repositório contém um conjunto de ferramentas para geração de dados sin
 
 O objetivo é criar datasets de **roleplay** para Fine-Tuning de LLMs (Large Language Models), especializando o modelo em **escrita criativa** e **roleplay**, focando em naturalidade do idioma, gírias, coerência emocional e diversidade de cenários.
 
+## Dataset
+Confira o dataset no meu repositório na **[HuggingFace](https://huggingface.co/datasets/juni0rs0uza/aurora-dataset-roleplay-ptbr)**
+
 ---
 
 ## 📂 Estrutura do Projeto
